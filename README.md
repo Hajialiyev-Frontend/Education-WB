@@ -18,3 +18,4 @@
 
 Nümunə məlumatlar `src/data.ts` faylındadır. Layihə Vite + React + TypeScript ilə hazırlanıb.
 # Education-WB
+# Education-WB
